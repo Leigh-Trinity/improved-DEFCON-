@@ -1,0 +1,133 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.4 Chrome/138.0.7204.97 Electron/37.2.1 Safari/537.36" version="28.0.4">
+  <diagram name="Page-1" id="omLQ1jqoPz6Kzb1RSqS9">
+    <mxGraphModel dx="1314" dy="2079" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nR6tZ08AdBVrPsBhVrcZ-1" value="disass main" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nR6tZ08AdBVrPsBhVrcZ-2" value="disass vulnerable" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nR6tZ08AdBVrPsBhVrcZ-3" value="b * strcpy" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nR6tZ08AdBVrPsBhVrcZ-7" value="x/18wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="540" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nR6tZ08AdBVrPsBhVrcZ-11" value="p/d ($ebp-$esp)/4+4" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nR6tZ08AdBVrPsBhVrcZ-12" value="p &amp;amp;rop1" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="890" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nR6tZ08AdBVrPsBhVrcZ-13" value="p &amp;amp;rop2" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="950" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nR6tZ08AdBVrPsBhVrcZ-14" value="p &amp;amp;rop3" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="1010" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c4ct88xIZkAZSmabzaXz-1" value="gdb-peda -q rop" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c4ct88xIZkAZSmabzaXz-3" value="cat /proc/sys/kernel/randomize_va_space" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="-240" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c4ct88xIZkAZSmabzaXz-4" value="su root" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="-320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c4ct88xIZkAZSmabzaXz-5" value="sudo echo 0 &gt; /proc/sys/kernel/randomize_va_space" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="25" y="-180" width="290" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c4ct88xIZkAZSmabzaXz-6" value="cat /proc/sys/kernel/randomize_va_space" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="-120" width="300" height="60" as="geometry" />
+        </mxCell>
+        <UserObject label="run $(python3 -c &quot;import sys; sys.stdout.buffer.write(b&#39;A&#39;*20      )&quot;) &#xa;" link="run $(python3 -c &quot;import sys; sys.stdout.buffer.write(b&#39;A&#39;*20      )&quot;) &#xa;" id="xSU6REEAixtx1xo3PsqD-1">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="90" y="370" width="190" height="70" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-2" value="p $ebp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <UserObject label="run $(python3 -c &quot;import sys; sys.stdout.buffer.write(b&#39;A&#39; * 32+b&#39;BBBB&#39;+b&#39;CCCC&#39;+b&#39;DDDD&#39;)&quot;)" link="run $(python3 -c &quot;import sys; sys.stdout.buffer.write(b&#39;A&#39; * 268+b&#39;BBBB&#39;+b&#39;CCCC&#39;+b&#39;DDDD&#39;)&quot;)" id="xSU6REEAixtx1xo3PsqD-4">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="-205" y="1170" width="750" height="60" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-5" value="ni" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="1250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-6" value="x/18wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="1330" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-7" value="c" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="115" y="1410" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-10" value="quit" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="115" y="1490" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-11" value="rop.py" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="1580" width="120" height="60" as="geometry" />
+        </mxCell>
+        <UserObject label="gdb --args ./rop &quot;$(cat payload.bin)&quot;" link="gdb --args ./rop &quot;$(cat payload.bin)&quot;" id="xSU6REEAixtx1xo3PsqD-12">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="86" y="1730" width="178" height="60" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-13" value="disass main" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="115" y="1800" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-14" value="disass vulnerable" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="1870" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-15" value="gcc -fno-stack-protector -no-pie rop.c -o rop" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="10" y="-410" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-16" value="x/18wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="550" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-17" value="x/18wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="540" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-18" value="ni" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="680" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-19" value="x/18wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="750" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-20" value="p $ebp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="830" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-21" value="c&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="1080" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-22" value="python3 rop.py &amp;gt;payload.bin" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="70" y="1660" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-23" value="b * strcpy" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="1940" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-24" value="run" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="2020" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-25" value="x/18wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="2100" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-26" value="ni" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="2180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xSU6REEAixtx1xo3PsqD-27" value="x/18wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="2260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="notkC5A0iv1ojMTHVYEa-4" value="su user" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="-60" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="notkC5A0iv1ojMTHVYEa-5" value="c" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="2340" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

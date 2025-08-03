@@ -1,0 +1,89 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.4 Chrome/138.0.7204.97 Electron/37.2.1 Safari/537.36" version="28.0.4">
+  <diagram name="Page-1" id="YCv54EDySH9tEsM4tJ8W">
+    <mxGraphModel dx="464" dy="945" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-C1iK27NNeYIbeVqwEyQ-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="oAODblywfsD2KTgoA_12-1" target="-C1iK27NNeYIbeVqwEyQ-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-1" value="gcc -fno-stack-protector -g -O0 -z execstack -no-pie game.c -o game" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="170" y="60" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-3" value="gdb-gef -q game" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="150" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-4" value="disass main" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="230" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-5" value="b * strcpy" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="310" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-6" value="run AAAAAAAAAA" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-7" value="display/60wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="480" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-8" value="p $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="560" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-10" value="p $ebp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="640" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-11" value="x/wx return address" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="720" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-12" value="p &amp;amp;z" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="800" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-14" value="ni" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="880" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-15" value="display/60wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="960" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-16" value="c" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="1040" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3eCvrS8YvEb9IaZV0fAW-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oAODblywfsD2KTgoA_12-17" target="3eCvrS8YvEb9IaZV0fAW-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;br/&gt;&lt;br&gt;run $(python3 -c &quot;import sys; sys.stdout.buffer.write(b&#39;A&#39; * 50)&quot;)&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" link=" &#xa;run $(python3 -c &quot;import sys; sys.stdout.buffer.write(b&#39;\x90&#39; * 268)&quot;) &#xa;" id="oAODblywfsD2KTgoA_12-17">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="90" y="1120" width="400" height="60" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="oAODblywfsD2KTgoA_12-18" value="ni" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="230" y="1190" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-19" value="c" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="230" y="1270" width="120" height="60" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;br&gt;&lt;br&gt;run $(python3 -c &quot;import sys; sys.stdout.buffer.write(b&#39;A&#39; * 52)&quot;)&lt;div&gt;&lt;br&gt;&lt;/div&gt;" link=" &#xa;run $(python3 -c &quot;import sys; sys.stdout.buffer.write(b&#39;\x90&#39; * 268)&quot;) &#xa;" id="oAODblywfsD2KTgoA_12-21">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="110" y="1340" width="400" height="60" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="oAODblywfsD2KTgoA_12-22" value="ni" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="240" y="1420" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-23" value="c" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="240" y="1660" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-24" value="display/60wx $esp" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="240" y="1500" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oAODblywfsD2KTgoA_12-25" value="p &amp;amp;z" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="240" y="1580" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-C1iK27NNeYIbeVqwEyQ-1" value="-g -o0 added" style="whiteSpace=wrap;html=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="480" y="60" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3eCvrS8YvEb9IaZV0fAW-1" value="python3 -c &quot;print(&#39;A&#39; * 50)&quot;" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="540" y="1120" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
